@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexPlanet Task 2 | Web Dev Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Flexbox Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">ApexTask <span>02</span></div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#todo">To-Do List</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Intermediate HTML, CSS & JavaScript</h1>
+    <p>Responsive layout with Flexbox & CSS Grid, Contact Form Validation, and Dynamic To-Do List.</p>
+  </section>
+
+  <!-- CSS Grid Main Content Area -->
+  <main class="grid-container">
+    <!-- Dynamic To-Do List Card -->
+    <section id="todo" class="card">
+      <h2>Dynamic To-Do List</h2>
+      <p class="subtitle">Add and remove tasks dynamically using DOM manipulation.</p>
+
+      <div class="todo-input-group">
+        <input type="text" id="taskInput" placeholder="Enter a new task..." />
+        <button id="addTaskBtn" type="button">Add Task</button>
+      </div>
+      <p id="todoError" class="error-msg"></p>
+
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <!-- Contact Form Card -->
+    <section id="contact" class="card">
+      <h2>Contact Form</h2>
+      <p class="subtitle">Includes JavaScript validation for required fields and email format.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="example@mail.com" />
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message..."></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+        <p id="formSuccess" class="success-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Ankit Yadav • ApexPlanet Internship Task 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
